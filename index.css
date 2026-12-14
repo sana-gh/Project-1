@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-hima-primary: #064E3B;
+  --color-hima-secondary: #10B981;
+  --color-hima-accent: #6EE7B7;
+  --color-hima-background: #F4F8F5;
+  --color-hima-text: #1F2937;
+  --color-hima-sand: #D6C5A5;
+
+  --color-priority-critical: #DC2626;
+  --color-priority-high: #EA580C;
+  --color-priority-medium: #EAB308;
+  --color-priority-low: #16A34A;
+  --color-priority-pending: #64748B;
+
+  --font-sans: "IBM Plex Sans Arabic", Arial, sans-serif;
+}
+
+:root {
+  font-family: "IBM Plex Sans Arabic", Arial, sans-serif;
+  color: #1F2937;
+  background-color: #F4F8F5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #6EE7B7;
+  color: #064E3B;
+}
